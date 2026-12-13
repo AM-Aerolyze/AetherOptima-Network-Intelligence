@@ -1,0 +1,6 @@
+scenario_code,scenario_name,network_lf_pct,rask_usc,cask_usc,net_revenue_musd,operating_profit_musd,premium_spill_pax,co2_emissions_kt
+SCEN_A_BASELINE,Scenario A: Unoptimized Static Baseline,97.94,13.147,5.549,7542.85,4359.28,476317,4410.65
+SCEN_B_OPTIMIZED,Scenario B: Optimized Fleet & Network Plan,89.54,12.784,5.475,8234.13,4707.83,320346,5032.49
+SCEN_C_FUEL_SHOCK,Scenario C: +20% Jet A-1 Fuel Price Shock,89.54,12.784,5.863,8234.13,4457.79,320346,5032.49
+SCEN_D_YIELD_DROP,Scenario D: -10% Yield Compression Shock,89.54,11.684,5.475,7525.18,3998.87,320346,5032.49
+SCEN_E_OEM_DELAY,Scenario E: -2 Widebody Delivery Delay,89.54,12.784,5.475,8234.13,4707.83,320346,5032.49

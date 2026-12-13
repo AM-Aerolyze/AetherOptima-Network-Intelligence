@@ -1,0 +1,31 @@
+route_id,dest_city,region,lifecycle_stage,hub_wave_bank,baseline_fleet,baseline_freq,optimized_fleet,optimized_fleet_id,optimized_freq,tails_allocated,baseline_profit_usd,optimized_profit_usd,profit_uplift_usd,spilled_f_reduced,spilled_j_reduced,co2_delta_tonnes,optimized_lf_pct,optimized_net_rev_usd,optimized_co2_tonnes
+AUH-JFK,New York JFK,North America,Core Hub Trunk,Morning,Airbus A380-800,14,Airbus A380-800,FLT_A388,14,4.3,736468769.94,736468769.94,0.0,0,0,0.0,99.64,1127851606.48,673410.3
+AUH-LHR,London Heathrow,Europe,Core Hub Trunk,Morning,Airbus A380-800,21,Airbus A380-800,FLT_A388,21,3.83,586040912.01,586040912.01,0.0,0,0,0.0,99.63,917599771.62,527674.4
+AUH-SYD,Sydney,Asia Pacific,Core Hub Trunk,Evening,Airbus A350-1000,7,Boeing 777-300ER,FLT_B77W,7,2.24,273664652.43,295921720.12,22257067.69,5840,-2920,46291.6,100.0,445065215.59,255148.4
+AUH-IAD,Washington Dulles,North America,Core Hub Trunk,Morning,Boeing 787-9 Dreamliner,7,Boeing 777-300ER,FLT_B77W,7,2.14,188192216.75,251652254.83,63460038.08,5840,8760,77349.3,86.61,392108230.94,241628.1
+AUH-ORD,Chicago O Hare,North America,Core Hub Trunk,Morning,Boeing 787-9 Dreamliner,7,Airbus A350-1000,FLT_A35K,7,1.92,180784393.17,211434435.32,30650042.14,0,7541,34390.7,85.1,350233330.61,202945.8
+AUH-CDG,Paris Charles de Gaulle,Europe,Core Hub Trunk,Morning,Boeing 787-9 Dreamliner,14,Airbus A350-1000,FLT_A35K,14,2.05,175533314.51,203086929.74,27553615.23,0,14156,32561.3,84.3,346951277.15,191801.3
+AUH-FRA,Frankfurt,Europe,Core Hub Trunk,Morning,Boeing 787-9 Dreamliner,14,Airbus A350-1000,FLT_A35K,14,1.94,162148656.82,192041234.01,29892577.19,0,15723,30297.2,84.84,327678769.92,178418.6
+AUH-ICN,Seoul Incheon,Asia Pacific,Core Hub Trunk,Evening,Boeing 787-9 Dreamliner,7,Boeing 777-300ER,FLT_B77W,7,1.42,116497498.82,150570925.43,34073426.61,5840,7018,47916.0,85.77,242237620.62,149787.0
+AUH-NRT,Tokyo Narita,Asia Pacific,Growth / Strategic,Evening,Boeing 787-9 Dreamliner,7,Airbus A350-1000,FLT_A35K,7,1.42,132396098.16,139736308.96,7340210.8,0,3959,24261.2,73.69,239888017.81,143072.2
+AUH-SIN,Singapore,Asia Pacific,Core Hub Trunk,Evening,Boeing 787-9 Dreamliner,7,Airbus A350-1000,FLT_A35K,7,1.11,98119639.43,113534325.37,15414685.94,0,7648,18078.4,83.62,192018012.99,106527.1
+AUH-ZRH,Zurich,Europe,Core Hub Trunk,Morning,Boeing 787-9 Dreamliner,7,Airbus A350-1000,FLT_A35K,7,0.96,93857018.36,111547741.95,17690723.59,0,8277,14940.7,84.28,178536491.32,87980.6
+AUH-YYZ,Toronto Pearson,North America,Core Hub Trunk,Morning,Boeing 777-300ER,7,Boeing 777-300ER,FLT_B77W,7,2.09,246774308.05,246774308.05,0.0,0,0,0.0,100.0,385767727.9,236004.7
+AUH-AMS,Amsterdam,Europe,Core Hub Trunk,Morning,Boeing 787-9 Dreamliner,7,Airbus A350-1000,FLT_A35K,7,1.01,85540372.09,98861476.9,13321104.81,0,6911,16050.3,84.41,169957058.68,94539.1
+AUH-BOS,Boston Logan,North America,Growth / Strategic,Morning,Boeing 787-9 Dreamliner,4,Airbus A350-1000,FLT_A35K,4,1.02,92233079.83,96765806.77,4532726.94,0,2316,18134.9,73.42,169727655.12,107002.9
+AUH-JNB,Johannesburg,Africa,Growth / Strategic,Midday,Boeing 787-9 Dreamliner,7,Boeing 787-10 Dreamliner,FLT_B781,7,1.27,87202094.06,89455161.61,2253067.55,0,2920,7932.9,81.01,163705498.49,103127.2
+AUH-DEL,New Delhi,South Asia,Core Hub Trunk,Evening,Boeing 787-10 Dreamliner,21,Boeing 787-10 Dreamliner,FLT_B781,21,1.96,105960535.02,105960535.02,0.0,0,0,0.0,100.0,222646322.36,127269.5
+AUH-CAI,Cairo,MENA,Core Hub Trunk,Midday,Boeing 787-10 Dreamliner,21,Boeing 787-10 Dreamliner,FLT_B781,21,1.98,118642710.57,118642710.57,0.0,0,0,0.0,100.0,237064542.12,130094.0
+AUH-MNL,Manila,Asia Pacific,Core Hub Trunk,Evening,Boeing 777-300ER,14,Boeing 777-300ER,FLT_B77W,14,2.88,222555295.14,222555295.14,0.0,0,0,0.0,98.63,410956895.73,303634.2
+AUH-BKK,Bangkok Suvarnabhumi,Asia Pacific,Core Hub Trunk,Evening,Boeing 777-300ER,14,Boeing 777-300ER,FLT_B77W,14,2.24,179671805.14,179671805.14,0.0,0,0,0.0,98.64,324807552.23,222024.7
+AUH-BOM,Mumbai,South Asia,Core Hub Trunk,Evening,Boeing 787-10 Dreamliner,21,Boeing 787-10 Dreamliner,FLT_B781,21,1.8,90366527.15,90366527.15,0.0,0,0,0.0,100.0,197628074.55,111936.6
+AUH-JED,Jeddah,MENA,Core Hub Trunk,Midday,Boeing 787-10 Dreamliner,21,Boeing 787-10 Dreamliner,FLT_B781,28,2.18,98037909.93,104503665.8,6465755.87,0,20449,31872.5,79.82,225828633.34,127489.8
+AUH-MAD,Madrid,Europe,Growth / Strategic,Morning,Boeing 787-9 Dreamliner,7,Boeing 787-9 Dreamliner,FLT_B789,7,1.11,74404711.94,74404711.94,0.0,0,0,0.0,91.46,137288169.17,85137.9
+AUH-HYD,Hyderabad,South Asia,Core Hub Trunk,Evening,Airbus A321neo LR,14,Boeing 787-9 Dreamliner,FLT_B789,14,1.32,31946908.23,38082030.73,6135122.5,0,6718,44301.2,71.84,108363113.93,85520.6
+AUH-BLR,Bengaluru,South Asia,Growth / Strategic,Evening,Airbus A321neo LR,14,Boeing 787-9 Dreamliner,FLT_B789,14,1.36,33765035.66,37661884.34,3896848.68,0,3677,46534.3,61.21,108725527.15,89879.8
+AUH-RUH,Riyadh,MENA,Core Hub Trunk,Midday,Airbus A321neo LR,28,Boeing 787-9 Dreamliner,FLT_B789,28,1.59,18213815.86,43535356.74,25321540.88,0,23035,38627.1,73.11,124694880.45,73484.4
+AUH-ISB,Islamabad,South Asia,Core Hub Trunk,Evening,Boeing 777-300ER,14,Boeing 777-300ER,FLT_B77W,14,1.33,67105630.55,67105630.55,0.0,0,0,0.0,98.62,150001701.39,104645.2
+AUH-FCO,Rome Fiumicino,Europe,Mature / Seasonal,Morning,Boeing 787-9 Dreamliner,10,Boeing 787-9 Dreamliner,FLT_B789,10,1.31,63784172.14,63784172.14,0.0,0,0,0.0,79.15,136240981.07,95849.0
+AUH-DOH,Doha,MENA,Mature / Seasonal,Midday,Airbus A320ceo,28,Boeing 787-9 Dreamliner,FLT_B789,35,1.62,-13011005.37,15380238.41,28391243.78,0,2263,34374.0,33.59,78693455.4,58334.1
+AUH-KHI,Karachi,South Asia,Mature / Seasonal,Evening,Airbus A321neo LR,14,Boeing 787-9 Dreamliner,FLT_B789,14,0.92,3290516.71,10991403.85,7700887.14,0,0,25362.6,53.45,55318832.14,48550.5
+AUH-AMM,Amman,MENA,Mature / Seasonal,Midday,Airbus A320ceo,14,Boeing 787-9 Dreamliner,FLT_B789,14,1.14,9094083.04,11288644.48,2194561.44,0,0,32565.6,42.4,66549258.87,69573.8

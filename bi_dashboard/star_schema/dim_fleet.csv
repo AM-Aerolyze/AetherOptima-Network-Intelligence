@@ -1,0 +1,8 @@
+fleet_id,aircraft_type,category,generation,tails_available,seats_f,seats_j,seats_y,total_seats,max_range_km,cruise_speed_kmh,turnaround_mins,max_daily_block_hrs,cargo_cap_tonnes,fuel_burn_kg_per_bh,co2_kg_per_bh,fixed_ownership_usd_per_bh,crew_maint_usd_per_bh
+FLT_A321LR,Airbus A321neo LR,Narrowbody Next-Gen,Next-Gen,14,0,16,180,196,7400,840,55,13.5,4.2,2450,7742,1850.0,1620.0
+FLT_B789,Boeing 787-9 Dreamliner,Widebody Core,Next-Gen,22,0,28,262,290,14140,903,90,15.0,16.5,5400,17064,3450.0,2780.0
+FLT_B781,Boeing 787-10 Dreamliner,Widebody High-Density,Next-Gen,10,0,32,304,336,11910,903,95,14.5,18.0,5850,18486,3820.0,2950.0
+FLT_A35K,Airbus A350-1000,Widebody Flagship ULH,Next-Gen,8,0,44,327,371,16100,910,105,15.8,21.0,6550,20698,4450.0,3320.0
+FLT_A388,Airbus A380-800,Superjumbo 3-Cabin Flagship,Legacy,6,11,70,405,486,14800,903,135,14.0,18.5,11400,36024,4950.0,5180.0
+FLT_B77W,Boeing 777-300ER,Widebody 3-Cabin Trunk,Legacy,9,8,40,322,370,13650,892,110,14.2,22.5,7850,24806,3100.0,3890.0
+FLT_A320CEO,Airbus A320ceo,Narrowbody Legacy,Legacy,10,0,12,144,156,5200,828,50,12.5,3.1,2680,8469,1380.0,1790.0
