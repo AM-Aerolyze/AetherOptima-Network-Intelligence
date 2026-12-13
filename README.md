@@ -18,7 +18,7 @@
 ---
 
 ## Executive BI Dashboard Preview
-> **Launch Live Interactive Dashboard:** [Open AetherOptima Executive BI Dashboard](https://github.io) | [Power BI Star Schema and DAX Blueprint](bi_dashboard/PowerBI_DAX_Blueprint.md)
+ > **Launch Live Interactive Dashboard:** [Open AetherOptima Executive BI Dashboard](https://github.io) | [Power BI Star Schema and DAX Blueprint](bi_dashboard/PowerBI_DAX_Blueprint.md)
 
 ![AetherOptima Executive Hub Network and Fleet BI Dashboard](dashboard_preview.png)
 
