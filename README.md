@@ -2,6 +2,7 @@
 
 **Full-Service Hub Network Planning, Fleet Assignment and Schedule Profitability Intelligence**  
 **Author:** Muhammad Asgher | [LinkedIn](https://linkedin.com) | [GitHub](https://github.com) | [Legal and Data Disclaimer](DISCLAIMER.md)
+
 ---
 
 ## Executive Summary and Reconciled Network Impact
@@ -18,11 +19,10 @@
 ---
 
 ## Executive BI Dashboard Preview
- > **Launch Live Interactive Dashboard:** [Open AetherOptima Executive BI Dashboard](https://github.io) | [Power BI Star Schema and DAX Blueprint](bi_dashboard/PowerBI_DAX_Blueprint.md)
+> **Interactive Dashboard:** Download [`bi_dashboard/AetherOptima_Executive_Dashboard.html`](bi_dashboard/AetherOptima_Executive_Dashboard.html) or explore the [`Power BI Star Schema and DAX Blueprint`](bi_dashboard/PowerBI_DAX_Blueprint.md).
 
 ![AetherOptima Executive Hub Network and Fleet BI Dashboard](dashboard_preview.png)
 
----
 
 ## 4-Pillar Airline Network Intelligence Architecture (14 Disciplines)
 
